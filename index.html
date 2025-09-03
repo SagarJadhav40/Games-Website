@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://getbootstrap.com/docs/5.3/assets/css/docs.css" rel="stylesheet">
+    <title>Bootstrap Example</title>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  </head>
+  <style>
+
+    #carouselExampleIndicators
+    {
+      margin: 4% 15% 0% 15%;  
+    }
+
+    .cards1
+    {
+        display: flex;
+        justify-content: space-evenly;
+        padding-top: 35px;
+    }
+
+    .navbar {
+            background-color: #343a40; /* Dark background for the navbar */
+        }
+        .navbar-brand, .nav-link {
+            color: white !important; /* White text for branding and links */
+        }
+        .navbar-brand:hover, .nav-link:hover {
+            color: #ff9800 !important; /* Orange hover effect */
+        }
+        .hero-section {
+            background: url('https://via.placeholder.com/1920x600') no-repeat center center/cover;
+            height: 100vh;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            text-align: center;
+        }
+        .hero-section h1 {
+            font-size: 3.5rem;
+            font-weight: bold;
+        }
+        .hero-section p {
+            font-size: 1.5rem;
+            margin: 20px 0;
+        }
+        .btn-primary {
+            background-color: #ff9800;
+            border: none;
+        }
+        .btn-primary:hover {
+            background-color: #e68900;
+        }
+
+    /* .navbar{
+      position: relative;
+      display: flex;
+    } */
+
+
+  </style>
+
+  <body >
+
+    <!-- Example Code -->
+    <!-- <h1 align="center" style="font-family: 'Times New Roman', Times, serif;font-size: 200px; background-color: brown;color: azure;text-shadow: 2px 3px yellow;">Games</h1> -->
+    <nav class="navbar navbar-expand-lg navbar-dark">
+      <div class="container">
+          <a href="index.html"><img src="https://i.pinimg.com/originals/72/3d/0a/723d0af616b1fe7d5c7e56a3532be3cd.png" alt="" class="rounded rounded-circle me-4 " height="60px" width="60px" ></a>
+          <a class="navbar-brand" href="#">GameZone</a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+              <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarNav">
+              <ul class="navbar-nav ms-auto">
+                  <li class="nav-item">
+                      <a class="nav-link" href="index.html">Home</a>
+                  </li>
+                  <li class="nav-item">
+                      <a class="nav-link" href="about.html">About</a>
+                  </li>
+                  <li class="nav-item">
+                      <a class="nav-link" href="games.html">Games</a>
+                  </li>
+                  <li class="nav-item">
+                      <a class="nav-link" href="contact.html">Contact</a>
+                  </li>
+              </ul>
+          </div>
+      </div>
+  </nav>
+
+
+    <div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+          <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+          <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+          <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="3" aria-label="Slide 4"></button>
+
+          <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="4" aria-label="Slide 5"></button>
+          <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="5" aria-label="Slide 6"></button>
+          <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="6" aria-label="Slide 7"></button>
+                                      
+        </div>
+        <div class="carousel-inner">
+            <div class="carousel-item active" data-bs-interval="2000">
+                <img src="https://i.pinimg.com/originals/26/f8/13/26f813acd81e1261e9adca05b1329b99.jpg" class="d-block  " alt="..." style="width: 100%;height: 500px;">
+              </div>
+          <div class="carousel-item "  data-bs-interval="2000">
+            <img src="https://th.bing.com/th?id=OIP.8uYJ2xgM7y8tqFgJzVjC2AHaEK&w=333&h=187&c=8&rs=1&qlt=90&o=6&dpr=1.3&pid=3.1&rm=2" class="d-block  " alt="..." style="width: 100%;height: 500px;">
+          </div>
+          <div class="carousel-item"  data-bs-interval="2000">
+            <img src="https://wallpapertag.com/wallpaper/full/4/a/1/226335-free-download-4k-gaming-wallpapers-3840x2160.jpg" class="d-block " alt="..." style="width: 100%;height: 500px;">
+          </div>
+          <div class="carousel-item"  data-bs-interval="2000">
+            <img src="https://wallpapercave.com/wp/wp8134322.jpg" class="d-block " alt="..." style="width: 100%;height: 500px;">
+          </div>
+          <div class="carousel-item"  data-bs-interval="2000">
+            <img src="https://wallpapercave.com/wp/2mFQbur.jpg" class="d-block " alt="..." style="width: 100%;height: 500px;">
+          </div>
+          <div class="carousel-item"  data-bs-interval="2000">
+            <img src="https://wallpapercave.com/wp/wp5505131.jpg" class="d-block " alt="..." style="width: 100%;height: 500px;">
+          </div>
+          <div class="carousel-item"  data-bs-interval="2000">
+            <img src="https://i.ytimg.com/vi/MIaL1jHaZyk/maxresdefault.jpg" class="d-block " alt="..." style="width: 100%;height: 500px;">
+          </div>
+        </div>
+        
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+      </div><br><br>
+   <div style="background-color: darkgoldenrod;padding-bottom: 30px; ">
+     <div class="cards1"  > 
+       <div class="card" style="width: 18rem;border-radius: 10px;border: 1px solid black;">
+       <a href="gta.html"> <img src="https://i1.wp.com/www.rockstarmag.fr/wp-content/uploads/2019/03/gta-vice-city-mod-hd.jpg?fit=1920%2C1080&ssl=1" class="card-img-top" alt="..."></a>
+        <div class="card-body">
+          <h5 class="card-title">GTA Vice City
+          <p class="card-text">This game gives so much of fun and enjoyment .</p>
+          <a href="#" class="btn btn-success">Buy $100</a>
+        </div>
+      </div>
+      <div class="card" style="width: 18rem;border-radius: 10px;border: 1px solid black;">
+        <a href="pubg.html"><img src="https://sm.ign.com/t/ign_in/screenshot/default/pubg-battlegrounds-d4of8_zak6.1200.jpg" class="card-img-top" alt="..."></a>
+        <div class="card-body">
+          <h5 class="card-title">PUBG
+          <p class="card-text">This game gives so much of fun and enjoyment .</p>
+          <a href="#" class="btn btn-success">Buy $200</a>
+        </div>
+      </div>
+      <div class="card" style="width: 18rem;border-radius: 10px;border: 1px solid black;">
+       <a href="car.html"> <img src="https://ucarecdn.com/55f431b4-116f-4114-af50-635cb9d6e8b1/" class="card-img-top" alt="..."></a>
+        <div class="card-body">
+          <h5 class="card-title">Asphalt 8
+          <p class="card-text">This game gives so much of fun and enjoyment .</p>
+          <a href="#" class="btn btn-success">Buy $50</a>
+        </div>
+      </div>
+     </div><br><br>
+     <div style="display: flex;justify-content: space-evenly;">
+     <div class="card" style="width: 18rem;border-radius: 10px;border: 1px solid black;">
+        <img src="https://i.ytimg.com/vi/gVwr8HbRtgs/maxresdefault.jpg" class="card-img-top" alt="...">
+        <div class="card-body">
+          <h5 class="card-title">Bus Race
+          <p class="card-text">This game gives so much of fun and enjoyment .</p>
+          <a href="#" class="btn btn-success">Buy $350</a>
+        </div>
+     </div>
+        <div class="card" style="width: 18rem;border-radius: 10px;border: 1px solid black;">
+            <img src="https://image.winudf.com/v2/image1/Y29tLmJpZ2FnLmJpa2Uuc3R1bnQubWFzdGVyX3NjcmVlbl8xN18xNTY2NDc4NjkwXzA2Nw/screen-18.jpg?fakeurl=1&type=.jpg" class="card-img-top" alt="...">
+            <div class="card-body">
+              <h5 class="card-title">Bike Race 
+              <p class="card-text">This game gives so much of fun and enjoyment .</p>
+              <a href="#" class="btn btn-success">Buy $250</a>
+            </div>
+          </div>
+
+          <div class="card" style="width: 18rem;border-radius: 10px;border: 1px solid black;">
+            <img src="https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto:best/f_auto/dpr_2.0/ncom/en_US/games/switch/t/truck-simulator-3-switch/hero" class="card-img-top" alt="..." style="height:fit-content;">
+            <div class="card-body">
+              <h5 class="card-title">Truck Race 
+              <p class="card-text">This game gives so much of fun and enjoyment .</p>
+              <a href="#" class="btn btn-success">Buy $150</a>
+            </div>
+          </div>
+        </div>
+        <br><br>
+        <div style="display: flex;justify-content: space-evenly;">
+        <div class="card" style="width: 18rem;border-radius: 10px;border: 1px solid black;">
+           <img src="https://m.media-amazon.com/images/I/91V6Q3or5NL.png" class="card-img-top" alt="...">
+           <div class="card-body">
+             <h5 class="card-title">Foot ball
+             <p class="card-text">This game gives so much of fun and enjoyment .</p>
+             <a href="#" class="btn btn-success">Buy $350</a>
+           </div>
+        </div>
+           <div class="card" style="width: 18rem;border-radius: 10px;border: 1px solid black;">
+               <img src="https://www.classywish.com/wp-content/uploads/2018/01/lodo.jpg" class="card-img-top" alt="...">
+               <div class="card-body">
+                 <h5 class="card-title">Ludo
+                 <p class="card-text">This game gives so much of fun and enjoyment .</p>
+                 <a href="#" class="btn btn-success">Buy $250</a>
+               </div>
+             </div>
+
+             <div class="card" style="width: 18rem;border-radius: 10px;border: 1px solid black;">
+               <img src="https://tse1.mm.bing.net/th?id=OIP.J0OAW-oQ1OPyc0PUx6WtTQHaEK&pid=Api&P=0&h=180" class="card-img-top" alt="..." style="height:fit-content;">
+               <div class="card-body">
+                 <h5 class="card-title">Carrom
+                 <p class="card-text">This game gives so much of fun and enjoyment .</p>
+                 <a href="#" class="btn btn-success">Buy $50</a>
+               </div>
+             </div>
+           </div>
+           <br><br>
+           <div style="display: flex;justify-content: space-evenly;">
+           <div class="card" style="width: 18rem;border-radius: 10px;border: 1px solid black;">
+              <img src="https://www.atyutka.com/wp-content/uploads/2020/08/Kho-Kho-Game.jpg" class="card-img-top" alt="...">
+              <div class="card-body">
+                <h5 class="card-title">Kho-Kho
+                <p class="card-text">This game gives so much of fun and enjoyment .</p>
+                <a href="#" class="btn btn-success">Buy $350</a>
+              </div>
+           </div>
+              <div class="card" style="width: 18rem;border-radius: 10px;border: 1px solid black;">
+                 <a href="https://www.king.com/game/candycrush?irgwc=1"> <img src="https://lh3.googleusercontent.com/AZNMGljew_lLXMinnzEaFZFk7r5K1-iDzGqOhGXf1TiK6ApNaJk-tAPy2R3SFefqo2Ue=h900" class="card-img-top" alt="..."></a>
+                  <div class="card-body">
+                    <h5 class="card-title">Candy Crush
+                    <p class="card-text">This game gives so much of fun and enjoyment .</p>
+                    <a href="#" class="btn btn-success">Buy $280</a>
+                  </div>
+                </div>
+      
+                <div class="card" style="width: 18rem;border-radius: 10px;border: 1px solid black;">
+                 <a href="https://subwaysurf.io/play"> <img src="https://i.ytimg.com/vi/-i0OIy5zSrs/maxresdefault.jpg" class="card-img-top" alt="..." style="height:fit-content;"></a>
+                  <div class="card-body">
+                    <h5 class="card-title">Subway Surfers 
+                    <p class="card-text">This game gives so much of fun and enjoyment .</p>
+                    <a href="#" class="btn btn-success">Buy $450</a>
+                  </div>
+                </div>
+              </div>
+              <br><br>
+              <div style="display: flex;justify-content: space-evenly;">
+              <div class="card" style="width: 18rem;border-radius: 10px;border: 1px solid black;">
+                <a href="https://www.rummycircle.com/"> <img src="https://couponqueen.co.uk/wp-content/uploads/2020/12/Where-you-can-play-Solitaire-for-Free-Online.png" class="card-img-top" alt="..."></a>
+                 <div class="card-body">
+                   <h5 class="card-title">Rummy circle
+                   <p class="card-text">This game gives so much of fun and enjoyment .</p>
+                   <a href="#" class="btn btn-success">Buy $250</a>
+                 </div>
+              </div>
+                 <div class="card" style="width: 18rem;border-radius: 10px;border: 1px solid black;">
+                     <img src="https://cff2.earth.com/uploads/2021/11/24110827/Games-scaled.jpg" class="card-img-top" alt="...">
+                     <div class="card-body">
+                       <h5 class="card-title">Chess
+                       <p class="card-text">This game gives so much of fun and enjoyment .</p>
+                       <a href="#" class="btn btn-success">Buy $450</a>
+                     </div>
+                   </div>
+         
+                  <div class="card" style="width: 18rem;border-radius: 10px;border: 1px solid black;">
+                     <img src="https://blog.foreigners.cz/wp-content/uploads/2013/03/Badminton.jpg" class="card-img-top" alt="..." style="height:fit-content;">
+                     <div class="card-body">
+                       <h5 class="card-title">Badminton 
+                       <p class="card-text">This game gives so much of fun and enjoyment .</p>
+                       <a href="#" class="btn btn-success">Buy $350</a>
+                     </div>
+                   </div>
+                  </div>
+       </div>
+    <br>
+    
+<div style="color: azure;margin-top: -25px;padding-top:20px ;padding-bottom:10px ;" class="bg-danger">
+      <h1 align="center">VISIT US ON SOCIAL MEDIA</h1>
+       <div style="margin-left:45%;">
+          <a href="https://www.facebook.com/miniplaycom"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAB4AAAAeCAYAAAA7MK6iAAAAAXNSR0IArs4c6QAAAn1JREFUSEvFll1oz1EYxz+LRsu83WxygaSIXLmQJuXCXNokFyhyRUSyxM3ukJfalEutlLU0K5m4cSNlYrUScuO1vCTZGmmLOF+dv87/OOd3zv/nYk/tYr//c57P85znOc/z1DFFUjdFXGoFTwPWAouBBdbpd8BrYAj4mRtILngZcBxoA+ZGjH8BrgGngBcpB1LgBuA0sB9QtDnyAzgHdAKTsQNF4EXATWBlDi2g8xDYAigV/0gMvAK4B8wvCa0cE3SdrYEqUyFwsy0URZySj8Bd4CXwHZgObAWWOwefWviYaywE7gO2p4jGuPT2AaOe7kFzUxe8bxeBA0VgefosA6ooVkeezyFT+V2eDRWZnuD7ync/4svArgywrnPA05Nh/bUDitqXMyYdx0LgeuATMDsDrJt57uj129wWHdXbXhoCbwTuZEClIufGra4cnsg899dh96p3Az2ZBhqBr1Z3luNE6rje9XUpueAOQHnIkbLgw0C3Dz4KnI1QXwFLcjwCrgLbIrpinPfBqmZVdUhqAT8GVkXs7AB6fbDG3f3IgaqKLIhcg+SbmVAzIjprgGEfrHan0aZi8UXd6U9urJx0Jo+q+oT9rtwfiUBlQ73/lw/W/znvUXpliusKsLPilN+5dBUaZykpA1ben8TA+n7LTKfNCXKtYN1kVaXHxqKGwLwCeC3gD4Dme9UUiy0CG8xSd9usPTMj8Fyw2qpa8SPfTtHq0wIMAnMC8BywBs4ms/6MhJxPLXsLbSfS+uJKCnzDrDt7zHj8HEtXClx5cuuBvabBtAJNkef01qbnEvAg9SxywL4N9ew3zvahbiVngtvk/0Sccr7U72UiLgXyD/0GGLB0H1VMfAgAAAAASUVORK5CYII="/></a>
+          <a href="https://www.instagram.com/minijuegos"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAB4AAAAeCAYAAAA7MK6iAAAAAXNSR0IArs4c6QAAAoxJREFUSEvl1kvozmkUwPHPXxaKGixcEkLTUGhk4X6NzcitWFiZmCkLCzaIsXFJuWXBgkgpq5mNy2ws3K8lZhrkWpSQSxILG/I7+v319uv3/N73nVf9lWfzvj2/c873Oec5l6dNB622DuL65sF98SM61YnQB9zH03qRrPK4D7ZhFnrUM1T4/hp/Y1XqECnw3MzDwxm4a5PAovg7LMLx4ocycO9M+A5+aBHarv4KPyF+v6wy8AEsaQH6AJ0xsMbGfvxeBQ6FuJ9u/xP8D0bluv9heP7/LbrjY7vdoscD8KgONDzairsI+bGYj0jGWvB1/FxjqxdepMCjcbUCvBo7EGVTuyIfYn8p7uE9RhRkwvubKfAUnE6Al2MPhmYGFmJiLncOf+YJuRMrE/oRmSsp8EycKFG8kIMiO3djRkEmdOJgcU3/5ocrmhmPS82CF+MQ1mUZuynh0VpswUb8USIzARebBUdYw+voRr8kwEcRjWdBHvqi2GTEtXxexayehpMlhqfjVN6BooWWrSNZVs+rAE/FmRQ4PgaguJZhb5ata/JwloEj46PMNiPCXlyTstw43yw4sjGycnDWCHZhdsFqeLsiS7CXuI1+JeBxuJwCx6nOJkLZXk6D8nCOyeXC2F94iH3F1lhjK3rEtRR4ZF4OCbYI5/ba1pcL1jaQlG40lBspcEymZynNfD8mV5RN1Gy0zKjPOVkOxGOhakX4n6TAsf84cUd17FZ+foOeVUMitNdnT5wNrVBKdGPU/la7XzaPYzTeyt9YX4Mf3g5p5CEQsP7ZXI0SaZ+trRwgHhUHiwaqHntd8mn0awOvy6LdGPjHENOqtDwbeVdHpg9r0uW4qudVOo2Am2Q2Jv79gT8BaMhxHzndaXwAAAAASUVORK5CYII="/></a>
+          <a href="https://twitter.com/miniplay_com"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAB4AAAAeCAYAAAA7MK6iAAAAAXNSR0IArs4c6QAAAfpJREFUSEvt1kuoT1EUx/HPjYEkz0J5RUlKDDDxyiOSMhDJQJEyUEhRBmJgQCkJkamJt4wkE4WBxESGTChJmUh5F2fVvv/uPd1z9/73v/lP7q7dGey1f9+91l57rdOjS6OnS1zD4P8W+aEI9ThcxjLMwA+cw2l8S55MSd9PvZ7VwaNxBXvwp8D9aXiK2QPYfsB1LMBYLO9rUwdvrQzv4B62F8DvY1PmgG+wMUXjcZPHB3AhLT7Hzmq+bRBeghcFUXlXRXEqtuBBE3gVWqfCT5zARXyvQQ7ifAH4c3Lg4WChHoWvGFkTjCS5i2vVyV/hI47jZAH4THXoo3W7gbJ6X8rSwTS/IObMAvAxnMqBd2NhlVyLsLZAtMQkNK/mwBvQ7y5KlDM28b6f5cBxt5HFs4YAGBJxHRPwNweO9ZXpHU8aAvhN7BhIp6lkRkU6jL0Y08EBVteeZ0uqCbwf27C4A/BLLG06dBN4Pl5jRAfersOjdsFhvxk3EI2j3XEWRwbblGuLkxFhX4MVhfQnWI9fnYCjnUWSHUqtLceOCO3KQUOkr8cTU8WKZj4vzahe8Q5zI95rlMZLOcPe9XqoI5Ojrs4tFPiNWykqrb+Lkr1NdxyeRoOPP4vpmIPx1X1Hi4v5PhWZ26k6lbD62eSSq23B0g3D4NJIdWzXtVD/A1e4TB/sCCruAAAAAElFTkSuQmCC"/></a>
+          <a href="https://www.youtube.com/@Y8official"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAB4AAAAeCAYAAAA7MK6iAAAAAXNSR0IArs4c6QAAAa9JREFUSEvt1jtoFUEUxvFfUBCCooWNpBGDdtrYiYWNEiLRMmUQUUFQBLVRfGBeRVJEbCzEImWqCKIopAi2goiKiGhlIRZ2aqGie2AX1sFw517u5qbIaZYdznx/zjdnHn16FH094loHr5rza8rqjRjBAXwrLdiO3djUwpLveI34RvzBSzzEr/rctOJ9eICdXfb8I47hTaWbgp/hYJehldwTDP0PPIBPDUEr2R34HD/1ig8X6/q0YfAhLKfgE7ifAY4e2IW9GblpyigWUvBFzGaIXcckTmIK0fG5cQr3UvDNov1vZCgEeLzM24ZbOFuMbciYex53UnBUG1W3ijq4yt2D2/WuXUHkcuVqvbkmcLUVFdcQufWIw2UOwy3mXykOoelOra6Dt5RWn8u0+kLpzD/b6RJmMiuOpjpdrnU7zTVW7Ij5tOIzuJsBXsRgh9spluJxCj6OEG0y4i54lYKjM981SUU/fqTg+H+O/Q3BH+FopZ3eTgFdwtYuwz+Ud/zblcAxvhlH8LV8DMSZHLdKO/EF74tz4SdelA+B33WBNfX0aaeyjnPXK+7YunYn9szqv6QmPx+V5GUqAAAAAElFTkSuQmCC"/></a>
+       </div>
+</div>
+      
+    <!-- End Example Code -->
+  </body>
+</html>
